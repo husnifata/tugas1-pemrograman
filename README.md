@@ -1,7 +1,7 @@
 # Tugas Praktik 1 - Aplikasi Restoran Sederhana
 
-**Mata Kuliah:** Pemrograman Berbasis Desktop
 **Nama Mahasiswa:** Husni Fatah  
+**Mata Kuliah:** Pemrograman Berbasis Desktop  
 **Program Studi:** Sistem Informasi
 
 ---
